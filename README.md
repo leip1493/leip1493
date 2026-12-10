@@ -47,9 +47,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leip1493/leip1493/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/leip1493/leip1493/output/github-snake.svg" />
-    <img alt="Animación de mis contribuciones" src="https://raw.githubusercontent.com/leip1493/leip1493/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leip1493/leip1493/pacman-output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/leip1493/leip1493/pacman-output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man comiendo mis contribuciones" src="https://raw.githubusercontent.com/leip1493/leip1493/pacman-output/pacman-contribution-graph.svg" />
   </picture>
 </p>
 
